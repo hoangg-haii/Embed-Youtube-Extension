@@ -50,13 +50,18 @@ Ghim biểu tượng tiện ích lên thanh công cụ và bấm vào để qué
 📁 Cấu trúc thư mục gợi ý
 
 ├── youtube-embed-converter.html   # Phiên bản Web App (Single-file)
-├── extension/                     # Phiên bản Browser Extension (Manifest V3)
-│   ├── manifest.json
-│   ├── popup.html
-│   ├── popup.css
-│   └── popup.js
-└── README.md
 
+├── extension/                     # Phiên bản Browser Extension (Manifest V3)
+
+│   ├── manifest.json
+
+│   ├── popup.html
+
+│   ├── popup.css
+
+│   └── popup.js
+
+└── README.md
 
 📄 Giấy phép (License)
 
