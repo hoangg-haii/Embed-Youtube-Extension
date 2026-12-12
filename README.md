@@ -1,52 +1,140 @@
-# Embed-Youtube-Extension
-Extension Vibe code tạo thành, dùng để lấy link embed của Youtube và mở lại trong Youtube cho các bạn nào muốn.
+# 🎬 YT Embed Converter & Finder
 
-🎬 YT Embed Converter & Finder
+**Lấy link YouTube từ video nhúng – nhanh chóng, đơn giản và tiện lợi!**
 
-Bộ công cụ gọn nhẹ giúp trích xuất và chuyển đổi đường dẫn nhúng (embed) hoặc mã <iframe> của YouTube sang đường dẫn xem trực tiếp (watch?v=... và youtu.be/...), giữ nguyên mốc thời gian bắt đầu.
+Bạn bắt gặp một video YouTube được nhúng trên website nhưng không biết cách mở trực tiếp trên YouTube? Hay bạn muốn lấy link video để chia sẻ với bạn bè?
 
-Dự án bao gồm 2 phiên bản: Web App (chạy trực tiếp trên trình duyệt) và Browser Extension (tự động quét video nhúng trên trang web).
+**YT Embed Converter & Finder** sẽ giúp bạn làm điều đó chỉ với vài thao tác đơn giản!
 
-✨ Tính năng chính
+Dự án cung cấp hai công cụ tiện lợi:
+- 🌐 **Web Tool:** Chuyển đổi link video nhúng hoặc mã iframe thành link YouTube thông thường.
+- 🧩 **Browser Extension:** Tự động tìm và lấy link các video YouTube được nhúng trên website bạn đang truy cập.
 
-1. Web Tool (youtube-embed-converter.html)
+---
 
-Nhận diện thông minh: Hỗ trợ link youtube.com/embed/, youtube-nocookie.com/embed/ và mã HTML <iframe>.
+## ✨ Tính năng nổi bật
 
-Giữ nguyên & tùy chỉnh thời gian: Tự động trích xuất tham số start= / t= và cho phép chỉnh sửa lại số giây bắt đầu.
+### 🌐 1. Web Tool – Chuyển đổi link YouTube
 
-Đa định dạng đầu ra: Xuất đồng thời link tiêu chuẩn (youtube.com/watch?v=...) và link rút gọn (youtu.be/...).
+Không cần cài đặt, chỉ cần mở file HTML bằng trình duyệt là có thể sử dụng ngay!
 
-Xem trước (Preview): Hiển thị ảnh thu nhỏ chất lượng cao và hỗ trợ phát thử video ngay trên trang.
+- **Nhận diện thông minh:** Hỗ trợ link `youtube.com/embed/`, `youtube-nocookie.com/embed/` và mã HTML `<iframe>`.
+- **Giữ nguyên thời gian bắt đầu:** Cho phép chỉnh sửa thời gian theo ý muốn.
+- **Xem trước video:** Hiển thị ảnh thumbnail chất lượng cao và hỗ trợ phát thử ngay trên trang.
+- **Chuyển đổi hàng loạt:** Xử lý nhiều link cùng lúc, tiết kiệm thời gian.
+- **Lịch sử chuyển đổi:** Tự động lưu 10 lần sử dụng gần nhất bằng LocalStorage.
+- **Giao diện linh hoạt:** Hỗ trợ chế độ Sáng / Tối, có thể tự động thích ứng hoặc chuyển đổi thủ công.
 
-Chế độ hàng loạt (Batch Mode) & Lịch sử: Chuyển đổi nhiều link cùng lúc và tự động lưu 10 lần gần nhất vào LocalStorage.
+### 🧩 2. Browser Extension – Tìm video nhúng trên website
 
-Giao diện Sáng / Tối: Tự động thích ứng hoặc chuyển đổi thủ công.
+Dành cho những ai thường xuyên xem video trên nhiều trang web khác nhau.
 
-2. Browser Extension (yt-embed-finder/)
+- **Tự động quét video:** Tìm các iframe YouTube trên trang web đang mở.
+- **Hỗ trợ Lazy Loading:** Nhận diện cả những video sử dụng `data-src`.
+- **Hỗ trợ iframe lồng nhau:** Có thể quét video trong các frame khác của trang.
+- **Thao tác nhanh:** Sao chép link hoặc mở trực tiếp video trên YouTube ngay từ cửa sổ tiện ích.
 
-Tự động quét trang: Tìm toàn bộ thẻ <iframe> YouTube trên trang web đang mở (hỗ trợ cả data-src lazy-load và allFrames lồng nhau).
+---
 
-Thao tác 1 chạm: Sao chép link nhanh hoặc mở trực tiếp video trên YouTube từ cửa sổ Popup.
+## 🚀 Hướng dẫn tải xuống và sử dụng
 
-🚀 Hướng dẫn sử dụng
+Bạn có thể chọn một trong hai cách sử dụng bên dưới. Không cần thực hiện cả hai!
 
-Sử dụng Web Tool
+### Cách 1: Sử dụng Web Tool (không cần cài đặt)
 
-Không cần cài đặt hay build phức tạp. Chỉ cần tải file youtube-embed-converter.html về máy và mở trực tiếp bằng bất kỳ trình duyệt nào (hoặc deploy thẳng lên GitHub Pages).
+<text>**Bước 1.** Tải file `youtube-embed-converter.html` từ repository.</text>
 
-Cài đặt Browser Extension (Chrome / Edge / Brave / Cốc Cốc)
+**Bước 2.** Mở file vừa tải bằng Chrome, Edge, Brave hoặc bất kỳ trình duyệt hiện đại nào.
 
-Tải về hoặc clone repository này về máy.
+**Bước 3.** Dán link nhúng YouTube hoặc mã `<iframe>` vào ô nhập liệu.
 
-Mở trình duyệt và truy cập chrome://extensions/ (hoặc edge://extensions/).
+**Bước 4.** Nhấn chuyển đổi và lấy link YouTube mà bạn muốn sử dụng.
 
-Bật Chế độ dành cho nhà phát triển (Developer mode) ở góc trên bên phải.
+💡 *Mẹo nhỏ:* Bạn cũng có thể tải file HTML về và lưu lại để sử dụng bất cứ lúc nào mà không cần truy cập lại GitHub.
 
-Chọn Tải tiện ích đã giải nén (Load unpacked) và trỏ tới thư mục chứa manifest.json.
+### Cách 2: Cài đặt Browser Extension (Chrome / Edge / Brave / Cốc Cốc)
 
-Ghim biểu tượng tiện ích lên thanh công cụ và bấm vào để quét video trên bất kỳ trang web nào.
+Để sử dụng tiện ích mở rộng, hãy thực hiện theo các bước sau:
 
-📄 Giấy phép (License)
+**Bước 1. Tải mã nguồn về máy**
 
-MIT License — Tự do sử dụng, chỉnh sửa và chia sẻ.
+- Truy cập repository của dự án.
+- Nhấn nút **Code → Download ZIP**.
+- Giải nén file ZIP vừa tải về.
+
+**Bước 2. Mở trang quản lý tiện ích**
+
+Truy cập đường dẫn tương ứng trên trình duyệt:
+
+- Chrome: `chrome://extensions/`
+- Edge: `edge://extensions/`
+- Brave: `brave://extensions/`
+- Cốc Cốc: `coccoc://extensions/`
+
+**Bước 3. Bật Developer Mode**
+
+Bật chế độ **Developer mode (Chế độ dành cho nhà phát triển)** ở góc trên bên phải trang quản lý tiện ích.
+
+**Bước 4. Cài đặt tiện ích**
+
+- Nhấn **Load unpacked (Tải tiện ích đã giải nén)**.
+- Chọn thư mục `yt-embed-finder` vừa giải nén (thư mục chứa file `manifest.json`).
+- Chờ trình duyệt tải tiện ích lên.
+
+**Bước 5. Bắt đầu sử dụng**
+
+- Mở một website có video YouTube được nhúng.
+- Nhấn biểu tượng YT Embed Converter & Finder trên thanh công cụ trình duyệt.
+- Tiện ích sẽ quét và hiển thị các video tìm được.
+- Chọn **Copy** để sao chép link hoặc **Open** để mở video trực tiếp trên YouTube.
+
+🎉 Vậy là xong! Bạn đã có thể sử dụng tiện ích.
+
+---
+
+## 📁 Cấu trúc dự án
+
+```text
+Embed-Youtube-Extension/
+│
+├── youtube-embed-converter.html   # Web Tool
+│
+└── yt-embed-finder/               # Browser Extension
+    ├── manifest.json
+    ├── popup.html
+    ├── popup.js
+    ├── content.js
+    └── ...
+```
+
+*Lưu ý: Cấu trúc bên trong thư mục Extension có thể thay đổi tùy theo phiên bản.*
+
+---
+
+## 🔒 Quyền riêng tư
+
+- Web Tool lưu lịch sử chuyển đổi trực tiếp trên trình duyệt bằng LocalStorage.
+- Không yêu cầu tài khoản hay đăng nhập.
+- Extension chỉ phục vụ việc tìm kiếm và trích xuất link video YouTube được nhúng trên trang web.
+
+---
+
+## 📄 Giấy phép
+
+Dự án được phát hành theo **MIT License**.
+
+Bạn hoàn toàn có thể sử dụng, chỉnh sửa và chia sẻ dự án theo các điều khoản của giấy phép.
+
+---
+
+## 💙 Một chút lời nhắn
+
+Nếu công cụ này hữu ích với bạn, đừng ngần ngại chia sẻ nó đến bạn bè nhé!
+
+Cảm ơn bạn đã ghé thăm và sử dụng **YT Embed Converter & Finder**. Chúc bạn có những trải nghiệm thật tiện lợi! 🎬
+
+## Feedback
+
+Đây là 1 dự án 30 phút do mình Vibecode bằng AI, dự án hoàn toàn ngẫu hứng và do mình nhây nhây. Nếu sản phẩm có vấn đề hoặc gặp lỗi trong quá trình sử dụng, vui lòng inbox vào mail: hoanghaidn63@gmail.com.
+
+Thánks kiu e vơ ry bo đỳ<3
