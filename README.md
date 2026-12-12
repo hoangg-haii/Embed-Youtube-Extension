@@ -138,3 +138,5 @@ Cảm ơn bạn đã ghé thăm và sử dụng **YT Embed Converter & Finder**.
 Đây là 1 dự án 30 phút do mình Vibecoding bằng AI, dự án hoàn toàn ngẫu hứng và do mình nhây và thích tự tạo ra giải pháp dựa trên vấn đề. Nếu sản phẩm có vấn đề hoặc gặp lỗi trong quá trình sử dụng, vui lòng inbox vào mail: hoanghaidn63@gmail.com, hoặc bạn tự sửa đi! :D
 
 Thánks kiu e vơ ry bo đỳ<3
+
+--- Một sản phẩm của Hoàngg Hảii ---
