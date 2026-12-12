@@ -1,5 +1,6 @@
 # Embed-Youtube-Extension
 Extension Vibe code tạo thành, dùng để lấy link embed của Youtube và mở lại trong Youtube cho các bạn nào muốn.
+
 🎬 YT Embed Converter & Finder
 
 Bộ công cụ gọn nhẹ giúp trích xuất và chuyển đổi đường dẫn nhúng (embed) hoặc mã <iframe> của YouTube sang đường dẫn xem trực tiếp (watch?v=... và youtu.be/...), giữ nguyên mốc thời gian bắt đầu.
