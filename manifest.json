@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YT Embed Finder",
+  "version": "1.0",
+  "description": "Tự động tìm các iframe YouTube nhúng trên trang web và chuyển đổi sang link xem video trực tiếp.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tìm video YouTube nhúng"
+  }
+}
