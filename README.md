@@ -95,19 +95,17 @@ Bật chế độ **Developer mode (Chế độ dành cho nhà phát triển)** 
 ## 📁 Cấu trúc dự án
 
 ```text
-Embed-Youtube-Extension/
-│
-├── youtube-embed-converter.html   # Web Tool
-│
+Embed-Youtube-Extension/ # Web Tool
 └── yt-embed-finder/               # Browser Extension
     ├── manifest.json
     ├── popup.html
     ├── popup.js
-    ├── content.js
-    └── ...
+    ├── popup.js
+    └── icons
+        └── icon128.png
 ```
 
-*Lưu ý: Cấu trúc bên trong thư mục Extension có thể thay đổi tùy theo phiên bản.*
+*Lưu ý: Cấu trúc trong folder bắt buộc phải theo sơ đồ trên, hoặc bạn sẽ bị búng dsai!*
 
 ---
 
@@ -125,6 +123,8 @@ Dự án được phát hành theo **MIT License**.
 
 Bạn hoàn toàn có thể sử dụng, chỉnh sửa và chia sẻ dự án theo các điều khoản của giấy phép.
 
+Mình thích thì mình public, quan tâm eos gì.
+
 ---
 
 ## 💙 Một chút lời nhắn
@@ -135,6 +135,6 @@ Cảm ơn bạn đã ghé thăm và sử dụng **YT Embed Converter & Finder**.
 
 ## Feedback
 
-Đây là 1 dự án 30 phút do mình Vibecode bằng AI, dự án hoàn toàn ngẫu hứng và do mình nhây nhây. Nếu sản phẩm có vấn đề hoặc gặp lỗi trong quá trình sử dụng, vui lòng inbox vào mail: hoanghaidn63@gmail.com.
+Đây là 1 dự án 30 phút do mình Vibecoding bằng AI, dự án hoàn toàn ngẫu hứng và do mình nhây và thích tự tạo ra giải pháp dựa trên vấn đề. Nếu sản phẩm có vấn đề hoặc gặp lỗi trong quá trình sử dụng, vui lòng inbox vào mail: hoanghaidn63@gmail.com, hoặc bạn tự sửa đi! :D
 
 Thánks kiu e vơ ry bo đỳ<3
