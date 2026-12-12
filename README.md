@@ -47,22 +47,6 @@ Chọn Tải tiện ích đã giải nén (Load unpacked) và trỏ tới thư m
 
 Ghim biểu tượng tiện ích lên thanh công cụ và bấm vào để quét video trên bất kỳ trang web nào.
 
-📁 Cấu trúc thư mục gợi ý
-
-├── youtube-embed-converter.html   # Phiên bản Web App (Single-file)
-
-├── extension/                     # Phiên bản Browser Extension (Manifest V3)
-
-│   ├── manifest.json
-
-│   ├── popup.html
-
-│   ├── popup.css
-
-│   └── popup.js
-
-└── README.md
-
 📄 Giấy phép (License)
 
 MIT License — Tự do sử dụng, chỉnh sửa và chia sẻ.
