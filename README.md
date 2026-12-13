@@ -2,9 +2,15 @@
 
 **Lấy link YouTube từ video nhúng – nhanh chóng, đơn giản và tiện lợi!**
 
-Bạn bắt gặp một video YouTube được nhúng trên website nhưng không biết cách mở trực tiếp trên YouTube? Hay bạn muốn lấy link video để chia sẻ với bạn bè?
+Bạn bắt gặp một video YouTube được nhúng trên website nhưng không biết cách mở trực tiếp trên YouTube? Hay bạn muốn lấy link video để chia sẻ với bạn bè? 
 
-**YT Embed Converter & Finder** sẽ giúp bạn làm điều đó chỉ với vài thao tác đơn giản!
+Bạn bị lỗi âm thanh, subcription khi xem trực tiếp trên trang web?
+
+Bạn muốn xem trên YT vì nhìu lí do khác?
+
+Đừng lo vì đã có:
+
+**YT Embed Converter & Finder**
 
 Dự án cung cấp hai công cụ tiện lợi:
 - 🌐 **Web Tool:** Chuyển đổi link video nhúng hoặc mã iframe thành link YouTube thông thường.
@@ -38,21 +44,7 @@ Dành cho những ai thường xuyên xem video trên nhiều trang web khác nh
 
 ## 🚀 Hướng dẫn tải xuống và sử dụng
 
-Bạn có thể chọn một trong hai cách sử dụng bên dưới. Không cần thực hiện cả hai!
-
-### Cách 1: Sử dụng Web Tool (không cần cài đặt)
-
-<text>**Bước 1.** Tải file `youtube-embed-converter.html` từ repository.</text>
-
-**Bước 2.** Mở file vừa tải bằng Chrome, Edge, Brave hoặc bất kỳ trình duyệt hiện đại nào.
-
-**Bước 3.** Dán link nhúng YouTube hoặc mã `<iframe>` vào ô nhập liệu.
-
-**Bước 4.** Nhấn chuyển đổi và lấy link YouTube mà bạn muốn sử dụng.
-
-💡 *Mẹo nhỏ:* Bạn cũng có thể tải file HTML về và lưu lại để sử dụng bất cứ lúc nào mà không cần truy cập lại GitHub.
-
-### Cách 2: Cài đặt Browser Extension (Chrome / Edge / Brave / Cốc Cốc)
+### Cài đặt Browser Extension (Chrome / Edge / Brave / Cốc Cốc)
 
 Để sử dụng tiện ích mở rộng, hãy thực hiện theo các bước sau:
 
@@ -61,6 +53,9 @@ Bạn có thể chọn một trong hai cách sử dụng bên dưới. Không c�
 - Truy cập repository của dự án.
 - Nhấn nút **Code → Download ZIP**.
 - Giải nén file ZIP vừa tải về.
+
+  <img width="1042" height="519" alt="image" src="https://github.com/user-attachments/assets/2fbb443b-7596-4a87-ba8d-ef11f82f080e" />
+
 
 **Bước 2. Mở trang quản lý tiện ích**
 
@@ -75,11 +70,17 @@ Truy cập đường dẫn tương ứng trên trình duyệt:
 
 Bật chế độ **Developer mode (Chế độ dành cho nhà phát triển)** ở góc trên bên phải trang quản lý tiện ích.
 
+<img width="485" height="93" alt="image" src="https://github.com/user-attachments/assets/839450c9-5eaf-42a5-a961-73e49463f377" />
+
+
 **Bước 4. Cài đặt tiện ích**
 
 - Nhấn **Load unpacked (Tải tiện ích đã giải nén)**.
 - Chọn thư mục `yt-embed-finder` vừa giải nén (thư mục chứa file `manifest.json`).
 - Chờ trình duyệt tải tiện ích lên.
+
+  <img width="523" height="311" alt="image" src="https://github.com/user-attachments/assets/d597e2ec-f5c7-4ac3-9cee-33b931017e22" />
+
 
 **Bước 5. Bắt đầu sử dụng**
 
